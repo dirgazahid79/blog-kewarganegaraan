@@ -46,17 +46,6 @@
       background-size: 48px 48px;
     }
 
-    /* Garis diagonal halus untuk banner/aksen */
-    .val-stripes {
-      background-image: repeating-linear-gradient(
-        -45deg,
-        rgba(255, 70, 85, 0.12),
-        rgba(255, 70, 85, 0.12) 6px,
-        transparent 6px,
-        transparent 14px
-      );
-    }
-
     /* Sudut terpotong (Chamfered Corners) khas UI Lobby & Buy Menu Valorant */
     .val-cut-card {
       clip-path: polygon(
@@ -79,17 +68,6 @@
         0 calc(100% - 10px)
       );
     }
-
-    /* Efek tombol Valorant dengan border luar ganda */
-    .val-btn-frame {
-      position: relative;
-      padding: 4px;
-      border: 1px solid rgba(236, 232, 225, 0.28);
-      transition: border-color 0.2s ease;
-    }
-    .val-btn-frame:hover {
-      border-color: #FF4655;
-    }
   </style>
 </head>
 <body class="val-grid-bg text-valCream font-sans antialiased selection:bg-valRed selection:text-white">
@@ -98,8 +76,13 @@
   <header class="sticky top-0 z-50 bg-valDark/95 backdrop-blur-md border-b border-valCream/15">
     <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="#beranda" class="flex items-center gap-3 group">
-        <!-- Logo Geometris Minimalis -->
-        <span class="w-3.5 h-3.5 bg-valRed inline-block rotate-45 group-hover:rotate-90 transition-transform duration-300"></span>
+        <!-- Logo Role Sentinel Valorant -->
+        <svg class="w-5 h-5 text-valRed group-hover:scale-110 transition-transform duration-200 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <!-- Mahkota benteng atas (3 menara) -->
+          <path d="M4 3h3v2.5h3.5V3h3v2.5H17V3h3v6H4V3z" />
+          <!-- Badan perisai meruncing ke bawah -->
+          <path d="M4 10.5h16v2.2c0 4.2-3.2 7.4-8 8.8-4.8-1.4-8-4.6-8-8.8v-2.2zm6.5 2.5v4.5h3V13h-3z" />
+        </svg>
         <span class="font-tactical font-bold text-valCream tracking-[0.18em] text-base md:text-lg uppercase">
           DIRGA ABHIRATH ZAHID
         </span>
@@ -122,12 +105,11 @@
 
   <!-- HERO SECTION -->
   <section id="beranda" class="relative border-b border-valCream/15 overflow-hidden">
-    <!-- Ornamen garis vertikal taktis di latar belakang -->
     <div class="max-w-6xl mx-auto px-6 py-20 md:py-24 relative">
       <!-- Dekorasi Koordinat Sudut -->
       <div class="hidden md:flex items-center justify-between font-tactical text-[11px] tracking-[0.25em] text-valCream/40 uppercase mb-8">
-        <span>// PROTOCOL: CIVIC-EDUCATION-2026</span>
-        <span>PRADITA UNIVERSITY [TANGERANG — ID]</span>
+        <span>// ROLE: SENTINEL-SAGE</span>
+        <span>PRADITA UNIVERSITY</span>
       </div>
 
       <div class="text-center space-y-6 relative z-10">
